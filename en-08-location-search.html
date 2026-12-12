@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 Location search</title>
+</head>
+<body>
+<div style="display:flex;gap:16px;font-family:'DM Sans',system-ui,sans-serif;font-size:14px" dir="ltr"><a href="index.html">All screens</a><a href="ar-08-location-search.html">Arabic version</a></div>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Cairo:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#e9e4da;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 0;box-sizing:border-box}
+a{color:#4e622f;text-decoration:none}a:hover{color:#3c4c24}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:12px;background:#4e622f;color:#fff;font-weight:600;font-size:17px;border:0;font-family:inherit;width:100%;box-sizing:border-box}
+a.btn:hover{color:#fff;background:#3c4c24}
+.gold{background:linear-gradient(135deg,#c99438,#e7bd70);color:#132238}
+.btn2{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:12px;background:#fff;color:#132238;font-weight:600;font-size:17px;border:1.5px solid #8d8577;font-family:inherit;width:100%;box-sizing:border-box}
+.lbl{font-size:13px;font-weight:600;color:#132238;display:block;margin-bottom:6px}
+.field{display:flex;align-items:center;gap:8px;width:100%;box-sizing:border-box;min-height:48px;padding:0 14px;border:1.5px solid #8d8577;border-radius:10px;font-family:inherit;font-size:16px;color:#132238;background:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:18px;border:1.5px solid #8d8577;background:#fff;font-family:inherit;font-size:14px;color:#132238;white-space:nowrap}
+.chip.on{background:#132238;border-color:#132238;color:#fff}
+.ph{background:repeating-linear-gradient(135deg,#ecebec 0 10px,#e2e0e1 10px 20px);display:flex;align-items:center;justify-content:center;color:#55575e;font-size:12px}
+.muted{color:#5c6574}
+.ib{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;border:0;background:transparent;color:#132238;padding:0;flex:none}
+.row{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid #e8e2e5;color:#132238;font-size:16px}
+.sec{font-size:13px;font-weight:600;color:#5c6574;text-transform:uppercase}
+</style>
+
+<div style="box-shadow:0 8px 30px rgba(0,0,0,.18);border-radius:28px;overflow:hidden"><div dir="ltr" style="width: 390px; height: 844px; box-sizing: border-box; padding-top: 47px; display: flex; flex-direction: column; background: #f7f3ec; font-family: 'DM Sans', -apple-system, system-ui, sans-serif; color: #132238; position: relative; overflow: hidden"><div style="display: flex; gap: 8px; align-items: center; padding: 0 16px; height: 56px; flex: none"><span class="field" style="border-color: #4e622f; border-radius: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span style="flex: 1">Manch<span style="display: inline-block; width: 2px; height: 20px; background: #4e622f; vertical-align: middle"></span></span><button class="ib" style="width: 28px; height: 28px" aria-label="Clear"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span><a href="en-07-home.html" style="font-weight: 600; min-height: 44px; display: flex; align-items: center; padding: 0 4px">Cancel</a></div>
+<div style="flex: 1; min-height: 0; overflow: hidden; padding: 0 16px; display: flex; flex-direction: column; gap: 12px"><button class="row" style="background: none; border: 0; border-bottom: 1px solid #e8e2e5; font-family: inherit; color: #4e622f; font-weight: 600; padding: 0"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4e622f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Use my current location</button>
+<div style="display: flex; flex-direction: column"><a href="en-09-results.html" class="row" style="color: #132238"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="flex: 1; display: flex; flex-direction: column"><span><b></b>Manchester</span></span><span class="muted" style="font-size: 13px">City</span></a><a href="en-09-results.html" class="row" style="color: #132238"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="flex: 1; display: flex; flex-direction: column"><span><b></b>Manchester City Centre</span></span><span class="muted" style="font-size: 13px">Area</span></a><a href="en-09-results.html" class="row" style="color: #132238"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="flex: 1; display: flex; flex-direction: column"><span><b></b>Manchester Airport</span></span><span class="muted" style="font-size: 13px">Area</span></a><a href="en-09-results.html" class="row" style="color: #132238"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="flex: 1; display: flex; flex-direction: column"><span><b></b><bdi dir="ltr">M1</bdi></span><span style="font-size: 13px" class="muted">Manchester</span></span><span class="muted" style="font-size: 13px">Postcode</span></a></div>
+<span class="sec">Recent searches</span>
+<div style="display: flex; flex-direction: column"><a href="en-09-results.html" class="row" style="color: #132238"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6574" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span style="flex: 1">Camden, London · Rent · 2+ bed</span></a></div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5" class="muted">Suggestions appear after 2 letters and forgive typos (“Manchster”). Arabic names return the same places.</p></div></div></div>
+</body>
+</html>
